@@ -303,6 +303,9 @@
 | [johnson-johnson.md](companies/johnson-johnson.md) | Johnson & Johnson — Our Credo, MedTech / IM software, official digital hire |
 | [thermo-fisher.md](companies/thermo-fisher.md) | Thermo Fisher — 4i values, official 4-step hire, instruments / PPD |
 | [boston-scientific.md](companies/boston-scientific.md) | Boston Scientific — device values, official STAR tips, implants / EP |
+| [stryker.md](companies/stryker.md) | Stryker — four values, official Gallup + AI-off live, MedSurg / ortho |
+| [intuitive.md](companies/intuitive.md) | Intuitive — CCEE, official Zoom-then-onsite, da Vinci / Ion |
+| [regeneron.md](companies/regeneron.md) | Regeneron — Regeneron Way, official seminar/exercise, genetics / GxP |
 
 ## Role-specific
 
@@ -502,6 +505,7 @@
 | [coding-rotate-array.md](answers/coding-rotate-array.md) | Rotate Array (three reversals, k mod n) |
 | [coding-reorganize-string.md](answers/coding-reorganize-string.md) | Reorganize String (even-slot / heap, no adjacent twins) |
 | [coding-first-missing-positive.md](answers/coding-first-missing-positive.md) | First Missing Positive (pigeonhole + cyclic place) |
+| [coding-is-graph-bipartite.md](answers/coding-is-graph-bipartite.md) | Is Graph Bipartite (BFS 2-color / odd cycle) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -534,6 +538,7 @@
 | [system-design-calendar.md](answers/system-design-calendar.md) | Shared calendar / Google Calendar (RRULE + busy index + reminders) |
 | [system-design-leaderboard.md](answers/system-design-leaderboard.md) | Real-time leaderboard / rank (sorted set + skip-list spans) |
 | [system-design-pastebin.md](answers/system-design-pastebin.md) | Pastebin / gist (blob vs metadata + expiry) |
+| [system-design-hotel-booking.md](answers/system-design-hotel-booking.md) | Hotel booking (room-night inventory + search vs book) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |

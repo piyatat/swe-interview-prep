@@ -254,6 +254,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Johnson & Johnson | [johnson-johnson.md](johnson-johnson.md) | Our Credo; official digital hire; MedTech / IM software |
 | Thermo Fisher Scientific | [thermo-fisher.md](thermo-fisher.md) | 4i values; official 4-step hire; instruments / PPD |
 | Boston Scientific | [boston-scientific.md](boston-scientific.md) | Device values; official STAR tips; implants / EP |
+| Stryker | [stryker.md](stryker.md) | Four values; official Gallup + AI-off live; MedSurg / ortho |
+| Intuitive (Intuitive Surgical) | [intuitive.md](intuitive.md) | CCEE; official Zoom-then-onsite; da Vinci / Ion |
+| Regeneron | [regeneron.md](regeneron.md) | Regeneron Way; official seminar/exercise; genetics / GxP |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

@@ -185,6 +185,7 @@
 | Rotate Array (three reversals, k mod n) | [coding-rotate-array.md](coding-rotate-array.md) |
 | Reorganize String (even-slot / heap) | [coding-reorganize-string.md](coding-reorganize-string.md) |
 | First Missing Positive (cyclic place) | [coding-first-missing-positive.md](coding-first-missing-positive.md) |
+| Is Graph Bipartite (BFS 2-color) | [coding-is-graph-bipartite.md](coding-is-graph-bipartite.md) |
 
 ## System design
 
@@ -222,6 +223,7 @@
 | Shared calendar / Google Calendar | [system-design-calendar.md](system-design-calendar.md) |
 | Real-time leaderboard / rank | [system-design-leaderboard.md](system-design-leaderboard.md) |
 | Pastebin / gist | [system-design-pastebin.md](system-design-pastebin.md) |
+| Hotel booking / room-night inventory | [system-design-hotel-booking.md](system-design-hotel-booking.md) |
 
 ## Behavioral (STAR outlines)
 

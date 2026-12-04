@@ -4740,3 +4740,59 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | What is Amazon S3? — AWS Docs | https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html |
 | Design a paste service (Pastebin) — System Design Interview Handbook | https://www.systemdesigninterview.com/guides/system-design-interview-handbook/83-design-a-paste-service-pastebin |
 | Pastebin system design — designbeyondcode | https://designbeyondcode.com/system-design/problems/pastebin/ |
+
+## Stryker engineering track (2026-12-04 ingest)
+
+| Title | URL |
+| --- | --- |
+| About — Stryker | https://www.stryker.com/us/en/about.html |
+| Our culture — Stryker | https://www.stryker.com/us/en/about/our-culture.html |
+| Hiring at Stryker | https://careers.stryker.com/hiring-at-stryker |
+| Acceptable AI Use in Stryker’s Hiring Process | https://careers.stryker.com/ai-acceptance-information |
+| Engineering jobs — Stryker Careers | https://careers.stryker.com/engineering |
+| How to prepare for an interview at Stryker — career blog | https://www.strykercareersblog.com/post/how-to-prepare-for-an-interview-at-stryker |
+| 3 engineering interview tips — Stryker career blog | https://www.strykercareersblog.com/post/3-engineering-interview-tips-and-advice-from-stryker-engineers |
+| Stryker Software Engineer Interview — Dataford | https://dataford.io/interview-guides/stryker/software-engineer |
+| Stryker Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Stryker-Software-Engineer-Interview-Questions-EI_IE1918.0,7_KO8,25.htm |
+
+## Intuitive engineering track (2026-12-04 ingest)
+
+| Title | URL |
+| --- | --- |
+| Who We Are — Intuitive Careers | https://careers.intuitive.com/en/who-we-are/ |
+| Learn About Our Hiring Process — Intuitive Careers | https://careers.intuitive.com/en/how-we-hire/ |
+| Careers at Intuitive | https://careers.intuitive.com/en/ |
+| Intuitive Surgical Software Engineer Interview — Dataford | https://dataford.io/interview-guides/intuitive-surgical/software-engineer |
+| Intuitive Interview Experience — Glassdoor | https://www.glassdoor.com/Interview/Intuitive-Interview-Questions-E8090.htm |
+
+## Regeneron engineering track (2026-12-04 ingest)
+
+| Title | URL |
+| --- | --- |
+| About Regeneron — Our Company | https://www.regeneron.com/about/our-company |
+| Careers at Regeneron | https://careers.regeneron.com/en/ |
+| How We Hire — Regeneron Careers | https://careers.regeneron.com/en/how-we-hire/ |
+| Culture & Inclusion (The Regeneron Way) | https://careers.regeneron.com/en/life-at-regeneron/culture-inclusion/ |
+| Regeneron Software Engineer Interview — Dataford | https://dataford.io/interview-guides/regeneron/software-engineer |
+| Regeneron Interview Experience — Glassdoor | https://www.glassdoor.com/Interview/Regeneron-Interview-Questions-E981.htm |
+
+## Is Graph Bipartite outline (2026-12-04 ingest)
+
+| Title | URL |
+| --- | --- |
+| 785. Is Graph Bipartite? — LeetCode | https://leetcode.com/problems/is-graph-bipartite/ |
+| Is Graph Bipartite? — NeetCode | https://neetcode.io/solutions/is-graph-bipartite |
+| Bipartite graph — Wikipedia | https://en.wikipedia.org/wiki/Bipartite_graph |
+| Graph coloring — Wikipedia | https://en.wikipedia.org/wiki/Graph_coloring |
+
+## Hotel booking system design outline (2026-12-04 ingest)
+
+| Title | URL |
+| --- | --- |
+| Property management system — Wikipedia | https://en.wikipedia.org/wiki/Property_management_system |
+| Overbooking — Wikipedia | https://en.wikipedia.org/wiki/Overbooking |
+| ACID — Wikipedia | https://en.wikipedia.org/wiki/ACID |
+| Transaction Isolation — PostgreSQL Docs | https://www.postgresql.org/docs/current/transaction-iso.html |
+| Hotel Booking System Design — sdeoffer | https://sdeoffer.com/system-design/hotel-booking/ |
+| Design a hotel booking system — DEV Community | https://dev.to/gowthampotureddi/design-a-hotel-booking-system-the-system-design-interview-walkthrough-4alo |
+| Hotel Reservation System Design — System Design Academy | https://www.systemdesign.academy/interview/design-hotel-reservation |
