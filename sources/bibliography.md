@@ -4796,3 +4796,58 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Hotel Booking System Design — sdeoffer | https://sdeoffer.com/system-design/hotel-booking/ |
 | Design a hotel booking system — DEV Community | https://dev.to/gowthampotureddi/design-a-hotel-booking-system-the-system-design-interview-walkthrough-4alo |
 | Hotel Reservation System Design — System Design Academy | https://www.systemdesign.academy/interview/design-hotel-reservation |
+
+## Pfizer engineering track (2026-12-05 ingest)
+
+| Title | URL |
+| --- | --- |
+| Pfizer’s Purpose, Core Values, and Purpose Blueprint | https://www.pfizer.com/about/purpose-history |
+| Who We Are — Pfizer Careers | https://www.pfizer.com/about/careers/who-we-are |
+| Typical Interview Process — Pfizer | https://www.pfizer.com/about/careers/typical-interview-process |
+| Working at CDI — Pfizer Center for Digital Innovation | https://centerfordigitalinnovation.pfizer.com/careers |
+| Pfizer Software Engineer Interview — Dataford | https://dataford.io/interview-guides/pfizer/software-engineer |
+| Pfizer Interview Experience — Glassdoor | https://www.glassdoor.com/Interview/Pfizer-Interview-Questions-E525.htm |
+
+## Vertex Pharmaceuticals engineering track (2026-12-05 ingest)
+
+| Title | URL |
+| --- | --- |
+| Careers at Vertex | https://www.vrtx.com/careers/ |
+| Culture and values — Vertex | https://www.vrtx.com/careers/culture-and-values/ |
+| Candidate FAQ — Vertex | https://www.vrtx.com/careers/vertex-candidate-faq/ |
+| Candidate use of AI in the Vertex hiring process | https://www.vrtx.com/candidate-use-ai-vertex-hiring-process/ |
+| Vertex Pharmaceuticals Software Engineer Interview — Dataford | https://dataford.io/interview-guides/vertex-pharmaceuticals/software-engineer |
+| Vertex Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Vertex-Software-Engineer-Interview-Questions-EI_IE28981.0,6_KO7,24.htm |
+
+## Nike engineering track (2026-12-05 ingest)
+
+| Title | URL |
+| --- | --- |
+| Nike Careers | https://careers.nike.com/ |
+| Software Engineer — Nike Careers (Hiring Game Plan) | https://careers.nike.com/software-engineer/job/R-82625 |
+| NIKE Software Engineer Interview — Dataford | https://dataford.io/interview-guides/nike/software-engineer |
+| NIKE Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/NIKE-Software-Engineer-Interview-Questions-EI_IE1699.0,4_KO5,22.htm |
+| Nike interview process 2026 — CureBugs | https://curebugs.com/interview-process/nike |
+| SDE-2 Nike Experience — LeetCode Discuss | https://leetcode.com/discuss/post/7650496/sde-2-nike-experience-by-anonymous_user-2tik/ |
+
+## Symmetric Tree outline (2026-12-05 ingest)
+
+| Title | URL |
+| --- | --- |
+| 101. Symmetric Tree — LeetCode | https://leetcode.com/problems/symmetric-tree/ |
+| Symmetric Tree — NeetCode | https://neetcode.io/solutions/symmetric-tree |
+| Binary tree — Wikipedia | https://en.wikipedia.org/wiki/Binary_tree |
+| Tree traversal — Wikipedia | https://en.wikipedia.org/wiki/Tree_traversal |
+
+## E-commerce cart + checkout system design outline (2026-12-05 ingest)
+
+| Title | URL |
+| --- | --- |
+| E-commerce — Wikipedia | https://en.wikipedia.org/wiki/E-commerce |
+| Inventory — Wikipedia | https://en.wikipedia.org/wiki/Inventory |
+| Saga pattern (long-running transaction) — Wikipedia | https://en.wikipedia.org/wiki/Saga_pattern |
+| Compensating transaction — Wikipedia | https://en.wikipedia.org/wiki/Compensating_transaction |
+| Overbooking — Wikipedia | https://en.wikipedia.org/wiki/Overbooking |
+| Making retries safe with idempotent APIs — AWS Builders' Library | https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/ |
+| Design Amazon checkout — ByteAtlas | https://byteatlas.app/system-design-case-studies/design-amazon-checkout |
+| Design an e-commerce cart and inventory system — InterviewKata | https://interviewkata.com/system-design/designs/36-ecommerce-cart.html |

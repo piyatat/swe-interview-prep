@@ -257,6 +257,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Stryker | [stryker.md](stryker.md) | Four values; official Gallup + AI-off live; MedSurg / ortho |
 | Intuitive (Intuitive Surgical) | [intuitive.md](intuitive.md) | CCEE; official Zoom-then-onsite; da Vinci / Ion |
 | Regeneron | [regeneron.md](regeneron.md) | Regeneron Way; official seminar/exercise; genetics / GxP |
+| Pfizer | [pfizer.md](pfizer.md) | Four values + published STAR samples; Digital / GxP |
+| Vertex Pharmaceuticals | [vertex.md](vertex.md) | Four values; official AI-off live / evals; specialty medicines |
+| Nike | [nike.md](nike.md) | Maxims; official Hiring Game Plan; DTC / ITC |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

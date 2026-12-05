@@ -306,6 +306,9 @@
 | [stryker.md](companies/stryker.md) | Stryker — four values, official Gallup + AI-off live, MedSurg / ortho |
 | [intuitive.md](companies/intuitive.md) | Intuitive — CCEE, official Zoom-then-onsite, da Vinci / Ion |
 | [regeneron.md](companies/regeneron.md) | Regeneron — Regeneron Way, official seminar/exercise, genetics / GxP |
+| [pfizer.md](companies/pfizer.md) | Pfizer — Courage / Excellence / Equity / Joy, Digital / GxP |
+| [vertex.md](companies/vertex.md) | Vertex — four values, official AI-off live, specialty medicines |
+| [nike.md](companies/nike.md) | Nike — Maxims, Hiring Game Plan, DTC / ITC |
 
 ## Role-specific
 
@@ -506,6 +509,7 @@
 | [coding-reorganize-string.md](answers/coding-reorganize-string.md) | Reorganize String (even-slot / heap, no adjacent twins) |
 | [coding-first-missing-positive.md](answers/coding-first-missing-positive.md) | First Missing Positive (pigeonhole + cyclic place) |
 | [coding-is-graph-bipartite.md](answers/coding-is-graph-bipartite.md) | Is Graph Bipartite (BFS 2-color / odd cycle) |
+| [coding-symmetric-tree.md](answers/coding-symmetric-tree.md) | Symmetric Tree (mirror-pair DFS) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -539,6 +543,7 @@
 | [system-design-leaderboard.md](answers/system-design-leaderboard.md) | Real-time leaderboard / rank (sorted set + skip-list spans) |
 | [system-design-pastebin.md](answers/system-design-pastebin.md) | Pastebin / gist (blob vs metadata + expiry) |
 | [system-design-hotel-booking.md](answers/system-design-hotel-booking.md) | Hotel booking (room-night inventory + search vs book) |
+| [system-design-ecommerce.md](answers/system-design-ecommerce.md) | E-commerce cart / checkout (reserve + saga) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |

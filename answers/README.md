@@ -186,6 +186,7 @@
 | Reorganize String (even-slot / heap) | [coding-reorganize-string.md](coding-reorganize-string.md) |
 | First Missing Positive (cyclic place) | [coding-first-missing-positive.md](coding-first-missing-positive.md) |
 | Is Graph Bipartite (BFS 2-color) | [coding-is-graph-bipartite.md](coding-is-graph-bipartite.md) |
+| Symmetric Tree (mirror-pair DFS) | [coding-symmetric-tree.md](coding-symmetric-tree.md) |
 
 ## System design
 
@@ -224,6 +225,7 @@
 | Real-time leaderboard / rank | [system-design-leaderboard.md](system-design-leaderboard.md) |
 | Pastebin / gist | [system-design-pastebin.md](system-design-pastebin.md) |
 | Hotel booking / room-night inventory | [system-design-hotel-booking.md](system-design-hotel-booking.md) |
+| E-commerce cart / checkout | [system-design-ecommerce.md](system-design-ecommerce.md) |
 
 ## Behavioral (STAR outlines)
 
