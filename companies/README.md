@@ -260,6 +260,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Pfizer | [pfizer.md](pfizer.md) | Four values + published STAR samples; Digital / GxP |
 | Vertex Pharmaceuticals | [vertex.md](vertex.md) | Four values; official AI-off live / evals; specialty medicines |
 | Nike | [nike.md](nike.md) | Maxims; official Hiring Game Plan; DTC / ITC |
+| Eli Lilly | [lilly.md](lilly.md) | Three values; official Tech 30-min 1:1s; SPE / GxP |
+| Merck & Co. (MSD) | [merck.md](merck.md) | Patients first; official AI-off live; not Merck KGaA |
+| McDonald's Global Technology | [mcdonalds.md](mcdonalds.md) | Five values; official GT recruiter guide; restaurant / order |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

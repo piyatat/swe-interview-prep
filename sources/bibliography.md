@@ -4851,3 +4851,56 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Making retries safe with idempotent APIs — AWS Builders' Library | https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/ |
 | Design Amazon checkout — ByteAtlas | https://byteatlas.app/system-design-case-studies/design-amazon-checkout |
 | Design an e-commerce cart and inventory system — InterviewKata | https://interviewkata.com/system-design/designs/36-ecommerce-cart.html |
+
+## Longest Common Prefix outline (2026-12-06 ingest)
+
+| Title | URL |
+| --- | --- |
+| 14. Longest Common Prefix — LeetCode | https://leetcode.com/problems/longest-common-prefix/ |
+| Longest Common Prefix — NeetCode | https://neetcode.io/solutions/longest-common-prefix |
+| Trie — Wikipedia | https://en.wikipedia.org/wiki/Trie |
+| NeetCode 150 list (company counts) — crackedprep | https://crackedprep.com/dsa-sheets/neetcode-150-questions |
+
+## Ad click aggregator system design outline (2026-12-06 ingest)
+
+| Title | URL |
+| --- | --- |
+| Online advertising — Wikipedia | https://en.wikipedia.org/wiki/Online_advertising |
+| Click-through rate — Wikipedia | https://en.wikipedia.org/wiki/Click-through_rate |
+| MapReduce — Wikipedia | https://en.wikipedia.org/wiki/MapReduce |
+| Stream processing — Wikipedia | https://en.wikipedia.org/wiki/Stream_processing |
+| Apache Kafka — Wikipedia | https://en.wikipedia.org/wiki/Apache_Kafka |
+| Design an Ad Click Aggregator — Hello Interview | https://www.hellointerview.com/learn/system-design/problem-breakdowns/ad-click-aggregator |
+| Design Ad-Click Aggregation — The HLD Handbook | https://hld.handbook.academy/curriculum/case-studies/ad-click-aggregation/ |
+
+## Eli Lilly engineering track (2026-12-06 ingest)
+
+| Title | URL |
+| --- | --- |
+| Why Lilly | https://careers.lilly.com/us/en/why-lilly |
+| How We Hire — Lilly | https://careers.lilly.com/us/en/how-we-hire |
+| Inside Lilly Technology: Interview Insights & Career Growth | https://careers.lilly.com/us/en/blogarticle/inside-lilly-technology-interview-insights-career-growth |
+| Technology at Lilly | https://careers.lilly.com/us/en/information-technology-overview |
+| Eli Lilly Software Engineer Interview — Dataford | https://dataford.io/interview-guides/eli-lilly/software-engineer |
+| Eli Lilly and Company Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Eli-Lilly-and-Company-Software-Engineer-Interview-Questions-EI_IE223.0,21_KO22,39.htm |
+
+## Merck & Co. (MSD) engineering track (2026-12-06 ingest)
+
+| Title | URL |
+| --- | --- |
+| Culture & values — Merck | https://www.merck.com/company-overview/culture-and-values/ |
+| How We Hire — Merck Careers | https://jobs.merck.com/us/en/hiring-process |
+| Information Technology — Merck Careers | https://jobs.merck.com/us/en/information-technology |
+| Purpose for Progress Impact Report 2025/2026 — Merck | https://www.merck.com/wp-content/uploads/sites/124/2026/08/PurposeforProgressMerckImpactReport2025-2026.pdf |
+| MSD Software Engineer Interview — Dataford | https://dataford.io/interview-guides/msd/software-engineer |
+| Merck Software Developer Interview — Glassdoor | https://www.glassdoor.com/Interview/Merck-Software-Developer-Interview-Questions-EI_IE438.0,5_KO6,24.htm |
+
+## McDonald's Global Technology track (2026-12-06 ingest)
+
+| Title | URL |
+| --- | --- |
+| Mission and Values — McDonald's Corporate Careers | https://careers.mcdonalds.com/mission-and-values |
+| Ace the interview — McDonald's Global Technology | https://medium.com/mcdonalds-technical-blog/ace-the-interview-586dc1394aaf |
+| McDonald's Corporate Careers | https://careers.mcdonalds.com/ |
+| McDonald's Software Engineer Interview — Dataford | https://dataford.io/interview-guides/mcdonalds/software-engineer |
+| McDonald's Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/McDonald-s-Software-Engineer-Interview-Questions-EI_IE432.0,10_KO11,28.htm |
