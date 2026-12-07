@@ -4904,3 +4904,52 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | McDonald's Corporate Careers | https://careers.mcdonalds.com/ |
 | McDonald's Software Engineer Interview — Dataford | https://dataford.io/interview-guides/mcdonalds/software-engineer |
 | McDonald's Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/McDonald-s-Software-Engineer-Interview-Questions-EI_IE432.0,10_KO11,28.htm |
+
+## Starbucks Technology track (2026-12-07 ingest)
+
+| Title | URL |
+| --- | --- |
+| Mission & Values — Starbucks Careers | https://careers.starbucks.com/culture/mission-and-values/ |
+| Hiring Process — Starbucks Careers | https://careers.starbucks.com/discover-opportunities/hiring-process/ |
+| Technology — Starbucks Careers | https://careers.starbucks.com/discover-opportunities/technology/ |
+| Culture — Starbucks Careers | https://careers.starbucks.com/culture/ |
+| Starbucks Software Engineer Interview — Dataford | https://dataford.io/interview-guides/starbucks/software-engineer |
+| Starbucks Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Starbucks-Software-Engineer-Interview-Questions-EI_IE2202.0,9_KO10,27.htm |
+| Starbucks Software Engineer interview with a Spring Boot assessment — PracHub | https://prachub.com/interview-experiences/starbucks-software-engineer-interview-with-a-spring-boot-assessment-6571 |
+
+## PepsiCo engineering track (2026-12-07 ingest)
+
+| Title | URL |
+| --- | --- |
+| Our Mission — PepsiCo | https://www.pepsico.com/about/mission |
+| Applicant Help — PepsiCo Careers | https://www.pepsicojobs.com/applicant-help/ |
+| PepsiCo Software Engineer Interview — Dataford | https://dataford.io/interview-guides/pepsico/software-engineer |
+| PepsiCo Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/PepsiCo-Software-Engineer-Interview-Questions-EI_IE522.0,7_KO8,25.htm |
+
+## CVS Health engineering track (2026-12-07 ingest)
+
+| Title | URL |
+| --- | --- |
+| Life at CVS Health | https://jobs.cvshealth.com/us/en/life |
+| Hiring Process — CVS Health | https://jobs.cvshealth.com/us/en/hiring-process |
+| CVS Health Software Engineer Interview — Dataford | https://dataford.io/interview-guides/cvs-health/software-engineer |
+| CVS Health Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/CVS-Health-Software-Engineer-Interview-Questions-EI_IE437.0,10_KO11,28.htm |
+
+## Roman to Integer outline (2026-12-07 ingest)
+
+| Title | URL |
+| --- | --- |
+| 13. Roman to Integer — LeetCode | https://leetcode.com/problems/roman-to-integer/ |
+| Roman to Integer — NeetCode | https://neetcode.io/solutions/roman-to-integer |
+| Roman numerals — Wikipedia | https://en.wikipedia.org/wiki/Roman_numerals |
+
+## Maps / navigation system design outline (2026-12-07 ingest)
+
+| Title | URL |
+| --- | --- |
+| Tiled web map — Wikipedia | https://en.wikipedia.org/wiki/Tiled_web_map |
+| Contraction hierarchies — Wikipedia | https://en.wikipedia.org/wiki/Contraction_hierarchies |
+| Dijkstra's algorithm — Wikipedia | https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm |
+| Geocoding — Wikipedia | https://en.wikipedia.org/wiki/Geocoding |
+| Design Google maps — ByteByteGo | https://blog.bytebytego.com/p/design-google-maps |
+| Design Google Maps (routing & navigation) — Ironclad Academy | https://ironclad.academy/system-design/articles/design-google-maps |

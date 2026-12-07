@@ -263,6 +263,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Eli Lilly | [lilly.md](lilly.md) | Three values; official Tech 30-min 1:1s; SPE / GxP |
 | Merck & Co. (MSD) | [merck.md](merck.md) | Patients first; official AI-off live; not Merck KGaA |
 | McDonald's Global Technology | [mcdonalds.md](mcdonalds.md) | Five values; official GT recruiter guide; restaurant / order |
+| Starbucks Technology | [starbucks.md](starbucks.md) | Five values; official hire + 4-day office; mobile order / rewards |
+| PepsiCo | [pepsico.md](pepsico.md) | GREAT5; official applicant path; CPG / plant / SQL |
+| CVS Health | [cvs.md](cvs.md) | Four values; official VJT fork; pharmacy / Aetna / PHI |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

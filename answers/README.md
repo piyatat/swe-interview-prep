@@ -188,6 +188,7 @@
 | Is Graph Bipartite (BFS 2-color) | [coding-is-graph-bipartite.md](coding-is-graph-bipartite.md) |
 | Symmetric Tree (mirror-pair DFS) | [coding-symmetric-tree.md](coding-symmetric-tree.md) |
 | Longest Common Prefix (vertical scan) | [coding-longest-common-prefix.md](coding-longest-common-prefix.md) |
+| Roman to Integer (subtractive look-ahead) | [coding-roman-to-integer.md](coding-roman-to-integer.md) |
 
 ## System design
 
@@ -228,6 +229,7 @@
 | Hotel booking / room-night inventory | [system-design-hotel-booking.md](system-design-hotel-booking.md) |
 | E-commerce cart / checkout | [system-design-ecommerce.md](system-design-ecommerce.md) |
 | Ad click aggregator / event-time windows | [system-design-ad-click.md](system-design-ad-click.md) |
+| Maps / navigation (tiles + CH routing) | [system-design-maps.md](system-design-maps.md) |
 
 ## Behavioral (STAR outlines)
 
