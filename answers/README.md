@@ -189,6 +189,7 @@
 | Symmetric Tree (mirror-pair DFS) | [coding-symmetric-tree.md](coding-symmetric-tree.md) |
 | Longest Common Prefix (vertical scan) | [coding-longest-common-prefix.md](coding-longest-common-prefix.md) |
 | Roman to Integer (subtractive look-ahead) | [coding-roman-to-integer.md](coding-roman-to-integer.md) |
+| First / last position (lower + upper bound) | [coding-first-last.md](coding-first-last.md) |
 
 ## System design
 
@@ -230,6 +231,7 @@
 | E-commerce cart / checkout | [system-design-ecommerce.md](system-design-ecommerce.md) |
 | Ad click aggregator / event-time windows | [system-design-ad-click.md](system-design-ad-click.md) |
 | Maps / navigation (tiles + CH routing) | [system-design-maps.md](system-design-maps.md) |
+| A/B testing / experimentation (hash + stats) | [system-design-ab-testing.md](system-design-ab-testing.md) |
 
 ## Behavioral (STAR outlines)
 

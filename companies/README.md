@@ -266,6 +266,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Starbucks Technology | [starbucks.md](starbucks.md) | Five values; official hire + 4-day office; mobile order / rewards |
 | PepsiCo | [pepsico.md](pepsico.md) | GREAT5; official applicant path; CPG / plant / SQL |
 | CVS Health | [cvs.md](cvs.md) | Four values; official VJT fork; pharmacy / Aetna / PHI |
+| Procter & Gamble | [procter-gamble.md](procter-gamble.md) | PVPs; official assessments + AI-off live |
+| The Coca-Cola Company | [coca-cola.md](coca-cola.md) | Purpose / growth behaviors; panel + Digital Network |
+| Caterpillar | [caterpillar.md](caterpillar.md) | Values in Action; official STAR; Cat Digital / autonomy |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

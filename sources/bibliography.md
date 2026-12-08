@@ -4953,3 +4953,51 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Geocoding — Wikipedia | https://en.wikipedia.org/wiki/Geocoding |
 | Design Google maps — ByteByteGo | https://blog.bytebytego.com/p/design-google-maps |
 | Design Google Maps (routing & navigation) — Ironclad Academy | https://ironclad.academy/system-design/articles/design-google-maps |
+
+## Procter & Gamble engineering track (2026-12-08 ingest)
+
+| Title | URL |
+| --- | --- |
+| Purpose, Values and Principles — P&G | https://us.pg.com/policies-and-practices/purpose-values-and-principles/ |
+| Hiring Process — P&G Careers | https://www.pgcareers.com/us/en/hiring-process |
+| Assessment Overviews — P&G Careers | https://www.pgcareers.com/us/en/assessment-overviews |
+| Life at P&G: Culture — P&G Careers | https://www.pgcareers.com/global/en/culture |
+| Procter & Gamble Software Engineer Interview — Dataford | https://dataford.io/interview-guides/procter-and-gamble/software-engineer |
+
+## The Coca-Cola Company engineering track (2026-12-08 ingest)
+
+| Title | URL |
+| --- | --- |
+| Purpose & Vision — The Coca-Cola Company | https://www.coca-colacompany.com/about-us/purpose-and-vision |
+| Hiring Process — The Coca-Cola Company | https://www.coca-colacompany.com/careers/hiring-process |
+| Digital & Technology Careers — The Coca-Cola Company | https://www.coca-colacompany.com/careers/career-areas/digital-and-technology-careers |
+| Purpose summary PDF — The Coca-Cola Company | https://www.coca-colacompany.com/content/dam/corporate/us/en/homepage/homepage-images/pdfs/coca-cola-company-purpose-summary.pdf |
+| Coca-Cola Software Engineer Interview — Dataford | https://dataford.io/interview-guides/coca-cola/software-engineer |
+| The Coca-Cola Company Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/The-Coca-Cola-Company-Software-Engineer-Interview-Questions-EI_IE161.0,21_KO22,39.htm |
+
+## Caterpillar engineering track (2026-12-08 ingest)
+
+| Title | URL |
+| --- | --- |
+| Caterpillar's Strategy / Values in Action | https://www.caterpillar.com/en/company/about-caterpillar/strategy.html |
+| Winning the Right Way — Caterpillar Code | https://www.caterpillar.com/en/company/about-caterpillar/code-of-conduct/digital-code/winning-the-right-way.html |
+| How to Ace Your Caterpillar Interview | https://careers.caterpillar.com/en/life-at-caterpillar/career-blogs/how-to-ace-your-caterpillar-interview/ |
+| CATERPILLAR Software Engineer Interview — Dataford | https://dataford.io/interview-guides/caterpillar/software-engineer |
+| Caterpillar Software Developer Interview — Glassdoor | https://www.glassdoor.com/Interview/Caterpillar-Software-Developer-Interview-Questions-EI_IE137.0,11_KO12,30.htm |
+
+## First and last position outline (2026-12-08 ingest)
+
+| Title | URL |
+| --- | --- |
+| 34. Find First and Last Position of Element in Sorted Array — LeetCode | https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/ |
+| Find First and Last Position — NeetCode | https://neetcode.io/solutions/find-first-and-last-position-of-element-in-sorted-array |
+| Binary search algorithm — Wikipedia | https://en.wikipedia.org/wiki/Binary_search_algorithm |
+
+## A/B testing / experimentation system design outline (2026-12-08 ingest)
+
+| Title | URL |
+| --- | --- |
+| A/B testing — Wikipedia | https://en.wikipedia.org/wiki/A/B_testing |
+| Overlapping Experiment Infrastructure — Google Research | https://research.google/pubs/overlapping-experiment-infrastructure-more-better-faster-experimentation/ |
+| Switchback Tests … at DoorDash | https://careersatdoordash.com/blog/switchback-tests-and-randomized-experimentation-under-network-effects-at-doordash/ |
+| Design an A/B Testing Platform — The Design Round | https://thedesignround.com/system-design/problems/80-ab-testing-platform |
