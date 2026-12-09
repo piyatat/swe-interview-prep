@@ -269,6 +269,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Procter & Gamble | [procter-gamble.md](procter-gamble.md) | PVPs; official assessments + AI-off live |
 | The Coca-Cola Company | [coca-cola.md](coca-cola.md) | Purpose / growth behaviors; panel + Digital Network |
 | Caterpillar | [caterpillar.md](caterpillar.md) | Values in Action; official STAR; Cat Digital / autonomy |
+| John Deere | [john-deere.md](john-deere.md) | Five values; ISG / Operations Center; reported HackerRank + STAR panels |
+| Kroger Technology | [kroger.md](kroger.md) | Feed the Human Spirit; reported Java PR review / DesignPair |
+| FedEx | [fedex.md](fedex.md) | Values in Action + Purple Promise; parcel tracking / hub IT |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

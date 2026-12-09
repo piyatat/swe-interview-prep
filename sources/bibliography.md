@@ -5001,3 +5001,52 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Overlapping Experiment Infrastructure — Google Research | https://research.google/pubs/overlapping-experiment-infrastructure-more-better-faster-experimentation/ |
 | Switchback Tests … at DoorDash | https://careersatdoordash.com/blog/switchback-tests-and-randomized-experimentation-under-network-effects-at-doordash/ |
 | Design an A/B Testing Platform — The Design Round | https://thedesignround.com/system-design/problems/80-ab-testing-platform |
+
+## John Deere engineering track (2026-12-09 ingest)
+
+| Title | URL |
+| --- | --- |
+| Code of Business Conduct — John Deere | https://www.deere.com/assets/pdfs/common/our-company/Deere_Code_en.pdf |
+| Software careers — John Deere | https://jobs.deere.com/go/Software/6675300/ |
+| Our Company & Purpose — John Deere | https://www.deere.com/en/our-company/about-john-deere/ |
+| Careers — John Deere EU | https://www.deere.eu/en-eu/careers |
+| John Deere Software Engineer Interview — Dataford | https://dataford.io/interview-guides/john-deere/software-engineer |
+| John Deere Software Engineer Interview Guide — PracHub | https://prachub.com/interview-guide/john-deere-software-engineer-interview-questions-guide-2026 |
+
+## Kroger Technology track (2026-12-09 ingest)
+
+| Title | URL |
+| --- | --- |
+| About — The Kroger Co. | https://www.thekrogerco.com/about/ |
+| Our Values — The Kroger Co. | https://www.thekrogerco.com/about/our-values/ |
+| Careers — The Kroger Co. | https://www.thekrogerco.com/careers/ |
+| Kroger's Interview Process (2026) — TechPrep | https://www.techprep.app/blog/kroger-interview-process |
+| Kroger Software Engineer Interview — Dataford | https://dataford.io/interview-guides/kroger/software-engineer |
+| Kroger Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Kroger-Software-Engineer-Interview-Questions-EI_IE386.0,6_KO7,24.htm |
+
+## FedEx engineering track (2026-12-09 ingest)
+
+| Title | URL |
+| --- | --- |
+| Life at FedEx — Values in Action / Purple Promise | https://careers.fedex.com/life-at-fedex |
+| Hiring and Development — FedEx Careers | https://careers.fedex.com/hiring-and-development |
+| Professional / IT careers — FedEx | https://careers.fedex.com/career-areas/professional/ |
+| FedEx Software Engineer Interview — Dataford | https://dataford.io/interview-guides/fedex/software-engineer |
+| FedEx Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/FedEx-Software-Engineer-Interview-Questions-EI_IE246.0,5_KO6,23.htm |
+
+## Merge Sorted Array outline (2026-12-09 ingest)
+
+| Title | URL |
+| --- | --- |
+| 88. Merge Sorted Array — LeetCode | https://leetcode.com/problems/merge-sorted-array/ |
+| Merge Sorted Array — NeetCode | https://neetcode.io/solutions/merge-sorted-array |
+| Merge algorithm — Wikipedia | https://en.wikipedia.org/wiki/Merge_algorithm |
+
+## Food delivery / DoorDash system design outline (2026-12-09 ingest)
+
+| Title | URL |
+| --- | --- |
+| Online food ordering — Wikipedia | https://en.wikipedia.org/wiki/Online_food_ordering |
+| How DoorDash Built a Next-Generation Real-Time Dispatch Platform | https://careersatdoordash.com/blog/how-doordash-built-a-next-generation-real-time-dispatch-platform/ |
+| Using ML and Optimization to Solve DoorDash's Dispatch Problem | https://careersatdoordash.com/blog/using-ml-and-optimization-to-solve-doordashs-dispatch-problem/ |
+| Food Delivery System Design Interview — SpaceComplexity | https://spacecomplexity.ai/blog/food-delivery-system-design-interview |

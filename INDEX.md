@@ -318,6 +318,9 @@
 | [procter-gamble.md](companies/procter-gamble.md) | P&G — PVPs, official assessments + AI-off interviews |
 | [coca-cola.md](companies/coca-cola.md) | Coca-Cola — purpose / growth behaviors, panel + Digital Network |
 | [caterpillar.md](companies/caterpillar.md) | Caterpillar — Values in Action, official STAR, Cat Digital / autonomy |
+| [john-deere.md](companies/john-deere.md) | John Deere — five values, ISG / Operations Center, reported HackerRank + STAR panels |
+| [kroger.md](companies/kroger.md) | Kroger Technology — Feed the Human Spirit, reported Java PR review / DesignPair |
+| [fedex.md](companies/fedex.md) | FedEx — Values in Action + Purple Promise, parcel tracking / hub IT |
 
 ## Role-specific
 
@@ -522,6 +525,7 @@
 | [coding-longest-common-prefix.md](answers/coding-longest-common-prefix.md) | Longest Common Prefix (vertical scan / trie follow-up) |
 | [coding-roman-to-integer.md](answers/coding-roman-to-integer.md) | Roman to Integer (subtractive look-ahead) |
 | [coding-first-last.md](answers/coding-first-last.md) | First / last position (lower + upper bound) |
+| [coding-merge-sorted-array.md](answers/coding-merge-sorted-array.md) | Merge Sorted Array (in-place from the back) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -559,6 +563,7 @@
 | [system-design-ad-click.md](answers/system-design-ad-click.md) | Ad click aggregator (event-time windows + billing reconcile) |
 | [system-design-maps.md](answers/system-design-maps.md) | Maps / navigation (tiles + CH routing + traffic) |
 | [system-design-ab-testing.md](answers/system-design-ab-testing.md) | A/B testing / experimentation (hash assignment + stats) |
+| [system-design-food-delivery.md](answers/system-design-food-delivery.md) | Food delivery / DoorDash (kitchen clock + three-sided dispatch) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |
