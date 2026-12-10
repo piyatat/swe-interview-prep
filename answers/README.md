@@ -191,6 +191,7 @@
 | Roman to Integer (subtractive look-ahead) | [coding-roman-to-integer.md](coding-roman-to-integer.md) |
 | First / last position (lower + upper bound) | [coding-first-last.md](coding-first-last.md) |
 | Merge Sorted Array (in-place from the back) | [coding-merge-sorted-array.md](coding-merge-sorted-array.md) |
+| Remove duplicates from sorted array (write pointer) | [coding-remove-duplicates.md](coding-remove-duplicates.md) |
 
 ## System design
 
@@ -234,6 +235,7 @@
 | Maps / navigation (tiles + CH routing) | [system-design-maps.md](system-design-maps.md) |
 | A/B testing / experimentation (hash + stats) | [system-design-ab-testing.md](system-design-ab-testing.md) |
 | Food delivery / DoorDash (kitchen clock + dispatch) | [system-design-food-delivery.md](system-design-food-delivery.md) |
+| Music streaming / Spotify (signed URL + CDN) | [system-design-music-streaming.md](system-design-music-streaming.md) |
 
 ## Behavioral (STAR outlines)
 

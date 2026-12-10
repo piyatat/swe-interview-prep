@@ -5050,3 +5050,53 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | How DoorDash Built a Next-Generation Real-Time Dispatch Platform | https://careersatdoordash.com/blog/how-doordash-built-a-next-generation-real-time-dispatch-platform/ |
 | Using ML and Optimization to Solve DoorDash's Dispatch Problem | https://careersatdoordash.com/blog/using-ml-and-optimization-to-solve-doordashs-dispatch-problem/ |
 | Food Delivery System Design Interview — SpaceComplexity | https://spacecomplexity.ai/blog/food-delivery-system-design-interview |
+
+## UPS engineering track (2026-12-10 ingest)
+
+| Title | URL |
+| --- | --- |
+| Our Culture — About UPS | https://about.ups.com/us/en/our-company/our-culture.html |
+| Our Company — About UPS | https://about.ups.com/us/en/our-company.html |
+| People and Culture — UPS Jobs | https://www.jobs-ups.com/us/en/people-and-culture |
+| Application and Onboarding — UPS Jobs | https://www.jobs-ups.com/us/en/application-and-onboarding |
+| IT — UPS Jobs | https://www.jobs-ups.com/us/en/it |
+| UPS Software Engineer Interview — Dataford | https://dataford.io/interview-guides/ups/software-engineer |
+| UPS Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/UPS-Software-Engineer-Interview-Questions-EI_IE3012.0,3_KO4,21.htm |
+
+## Costco Wholesale IT track (2026-12-10 ingest)
+
+| Title | URL |
+| --- | --- |
+| Mission and Code of Ethics — Costco | https://customerservice.costco.com/app/answers/detail/a_id/829/~/what-is-costcos-mission-statement-and-code-of-ethics%3F |
+| Culture and Values — Costco Careers | https://careers.costco.com/culture-and-values |
+| Costco Careers | https://careers.costco.com/ |
+| Costco's Interview Process (2026) — TechPrep | https://www.techprep.app/blog/costco-interview-process |
+| Costco Wholesale IT Specialist Interview — Glassdoor | https://www.glassdoor.com/Interview/Costco-Wholesale-IT-Specialist-Interview-Questions-EI_IE2590.0,16_KO17,30.htm |
+
+## Delta Air Lines engineering track (2026-12-10 ingest)
+
+| Title | URL |
+| --- | --- |
+| Corporate Careers — Delta Air Lines | https://www.delta.com/us/en/careers/corporate-careers |
+| Careers Overview — Delta Air Lines | https://www.delta.com/us/en/careers/overview |
+| Rules of the Road — Delta | https://www.delta.com/content/dam/delta-www/pdfs/policy/delta-rules-of-the-road.pdf |
+| TechOps careers — Delta | https://www.delta.com/us/en/careers/techops-careers |
+| Delta Air Lines Software Engineer Interview — Dataford | https://dataford.io/interview-guides/delta-air-lines/software-engineer |
+| Delta Air Lines Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Delta-Air-Lines-Software-Engineer-Interview-Questions-EI_IE197.0,15_KO16,33.htm |
+
+## Remove Duplicates from Sorted Array outline (2026-12-10 ingest)
+
+| Title | URL |
+| --- | --- |
+| 26. Remove Duplicates from Sorted Array — LeetCode | https://leetcode.com/problems/remove-duplicates-from-sorted-array/ |
+| Remove Duplicates From Sorted Array — NeetCode | https://neetcode.io/solutions/remove-duplicates-from-sorted-array |
+| In-place algorithm — Wikipedia | https://en.wikipedia.org/wiki/In-place_algorithm |
+
+## Music streaming / Spotify system design outline (2026-12-10 ingest)
+
+| Title | URL |
+| --- | --- |
+| Streaming media — Wikipedia | https://en.wikipedia.org/wiki/Streaming_media |
+| Smoother Streaming with BBR — Spotify Engineering | https://engineering.atspotify.com/2018/08/smoother-streaming-with-bbr |
+| How Spotify Aligned CDN Services — Spotify Engineering | https://engineering.atspotify.com/2020/02/how-spotify-aligned-cdn-services-for-a-lightning-fast-streaming-experience |
+| Design Spotify (Music Streaming) — SysDesignPrep | https://sysdesignprep.com/q/spotify |

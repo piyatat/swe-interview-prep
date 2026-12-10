@@ -272,6 +272,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | John Deere | [john-deere.md](john-deere.md) | Five values; ISG / Operations Center; reported HackerRank + STAR panels |
 | Kroger Technology | [kroger.md](kroger.md) | Feed the Human Spirit; reported Java PR review / DesignPair |
 | FedEx | [fedex.md](fedex.md) | Values in Action + Purple Promise; parcel tracking / hub IT |
+| UPS | [ups.md](ups.md) | Four values + Partnership; package tracking / hub IT |
+| Costco | [costco.md](costco.md) | Code of Ethics; warehouse / Travel IT; Issaquah |
+| Delta Air Lines | [delta.md](delta.md) | Care / Integrity / Resilience; IT vs TechOps; flight status |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 
