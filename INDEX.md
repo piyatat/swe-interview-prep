@@ -324,6 +324,9 @@
 | [ups.md](companies/ups.md) | UPS — four values + Partnership, package tracking / hub IT |
 | [costco.md](companies/costco.md) | Costco — Code of Ethics, warehouse / Travel IT, Issaquah |
 | [delta.md](companies/delta.md) | Delta Air Lines — Care / Integrity / Resilience, IT vs TechOps |
+| [united.md](companies/united.md) | United Airlines — Core4 Safety-first, HireVue, Digital Technology |
+| [southwest.md](companies/southwest.md) | Southwest — Heart / LUV Promise, official hire page, AWS-practical panel |
+| [american-airlines.md](companies/american-airlines.md) | American Airlines — purpose + ADEPT / IT, C#/Java, Fort Worth campus |
 
 ## Role-specific
 
@@ -530,6 +533,7 @@
 | [coding-first-last.md](answers/coding-first-last.md) | First / last position (lower + upper bound) |
 | [coding-merge-sorted-array.md](answers/coding-merge-sorted-array.md) | Merge Sorted Array (in-place from the back) |
 | [coding-remove-duplicates.md](answers/coding-remove-duplicates.md) | Remove duplicates from sorted array (write pointer) |
+| [coding-intersection-list.md](answers/coding-intersection-list.md) | Intersection of two linked lists (switch-head pointers) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -569,6 +573,7 @@
 | [system-design-ab-testing.md](answers/system-design-ab-testing.md) | A/B testing / experimentation (hash assignment + stats) |
 | [system-design-food-delivery.md](answers/system-design-food-delivery.md) | Food delivery / DoorDash (kitchen clock + three-sided dispatch) |
 | [system-design-music-streaming.md](answers/system-design-music-streaming.md) | Music streaming / Spotify (signed URL + CDN chunks) |
+| [system-design-flight-booking.md](answers/system-design-flight-booking.md) | Flight booking / airline CRS (PNR + nested class inventory) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |

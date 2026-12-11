@@ -275,6 +275,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | UPS | [ups.md](ups.md) | Four values + Partnership; package tracking / hub IT |
 | Costco | [costco.md](costco.md) | Code of Ethics; warehouse / Travel IT; Issaquah |
 | Delta Air Lines | [delta.md](delta.md) | Care / Integrity / Resilience; IT vs TechOps; flight status |
+| United Airlines | [united.md](united.md) | Core4 Safety-first; HireVue; Digital Technology / PNR |
+| Southwest Airlines | [southwest.md](southwest.md) | Heart / LUV Promise; official hire page; AWS-practical panel |
+| American Airlines | [american-airlines.md](american-airlines.md) | Purpose + ADEPT / IT; C#/Java; Fort Worth campus |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

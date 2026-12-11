@@ -5100,3 +5100,52 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Smoother Streaming with BBR — Spotify Engineering | https://engineering.atspotify.com/2018/08/smoother-streaming-with-bbr |
 | How Spotify Aligned CDN Services — Spotify Engineering | https://engineering.atspotify.com/2020/02/how-spotify-aligned-cdn-services-for-a-lightning-fast-streaming-experience |
 | Design Spotify (Music Streaming) — SysDesignPrep | https://sysdesignprep.com/q/spotify |
+
+## United Airlines engineering track (2026-12-11 ingest)
+
+| Title | URL |
+| --- | --- |
+| About United — United Airlines | https://www.united.com/en/us/fly/company/company-info/about-united.html |
+| United Digital Technology Careers | https://careers.united.com/us/en/united-digital-technology-careers |
+| Corporate Impact Report 2025 — United | https://corporateimpact.united.com/pdfs/united-corporate-impact-report-2025.pdf |
+| United Airlines Software Engineer Interview — Dataford | https://dataford.io/interview-guides/united-airlines/software-engineer |
+| United Airlines Software Developer Interview — Glassdoor | https://www.glassdoor.com/Interview/United-Airlines-Software-Developer-Interview-Questions-EI_IE683.0,15_KO16,34.htm |
+| United Airlines HireVue questions — Voomer | https://www.tryvoomer.com/blog/united-airlines-hirevue-interview-questions-what-to-expect |
+
+## Southwest Airlines engineering track (2026-12-11 ingest)
+
+| Title | URL |
+| --- | --- |
+| Home — Southwest Careers | https://careers.southwestair.com/us/en/ |
+| Our Hiring Process — Southwest | https://careers.southwestair.com/us/en/hiring-process/ |
+| Southwest Airlines Software Engineer Interview — Dataford | https://dataford.io/interview-guides/southwest-airlines/software-engineer |
+| Southwest Airlines Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Southwest-Airlines-Software-Engineer-Interview-Questions-EI_IE611.0,18_KO19,36.htm |
+
+## American Airlines engineering track (2026-12-11 ingest)
+
+| Title | URL |
+| --- | --- |
+| American Airlines Group overview | https://www.aa.com/web/i18n/customer-service/about-us/american-airlines-group.html |
+| Our Culture — American Airlines Jobs | https://jobs.aa.com/go/Our-Culture/8824000/ |
+| Jobs at American Airlines | https://jobs.aa.com/ |
+| Join us — American Airlines Tech Hub India | https://talent500.com/aatechhubindia/why-join-us/ |
+| American Airlines Software Engineer Interview — Dataford | https://dataford.io/interview-guides/american-airlines/software-engineer |
+| American Airlines Software Developer Interview — Glassdoor | https://www.glassdoor.com/Interview/American-Airlines-Software-Developer-Interview-Questions-EI_IE8.0,17_KO18,36.htm |
+
+## Intersection of Two Linked Lists outline (2026-12-11 ingest)
+
+| Title | URL |
+| --- | --- |
+| 160. Intersection of Two Linked Lists — LeetCode | https://leetcode.com/problems/intersection-of-two-linked-lists/ |
+| Intersection of Two Linked Lists — NeetCode | https://neetcode.io/solutions/intersection-of-two-linked-lists |
+| Linked list — Wikipedia | https://en.wikipedia.org/wiki/Linked_list |
+
+## Flight booking / airline CRS system design outline (2026-12-11 ingest)
+
+| Title | URL |
+| --- | --- |
+| Passenger name record — Wikipedia | https://en.wikipedia.org/wiki/Passenger_Name_Record |
+| Computer reservation system — Wikipedia | https://en.wikipedia.org/wiki/Computer_reservation_system |
+| Global distribution system — Wikipedia | https://en.wikipedia.org/wiki/Global_distribution_system |
+| Overbooking — Wikipedia | https://en.wikipedia.org/wiki/Overbooking |
+| Design an Airline Central Reservation System — Chirag Hasija | https://chiraghasija.cc/posts/design-airline-central-reservation-system-design/ |
