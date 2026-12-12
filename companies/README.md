@@ -278,6 +278,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | United Airlines | [united.md](united.md) | Core4 Safety-first; HireVue; Digital Technology / PNR |
 | Southwest Airlines | [southwest.md](southwest.md) | Heart / LUV Promise; official hire page; AWS-practical panel |
 | American Airlines | [american-airlines.md](american-airlines.md) | Purpose + ADEPT / IT; C#/Java; Fort Worth campus |
+| Progressive Insurance | [progressive.md](progressive.md) | IGOE + Profit; official Targeted Selection; SME tech stories |
+| Allstate | [allstate.md](allstate.md) | Shared Purpose; official simulation + technical; no general US visa |
+| USAA | [usaa.md](usaa.md) | Four values; official assessments + background; military-member stack |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

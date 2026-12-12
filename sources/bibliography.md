@@ -5149,3 +5149,53 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Global distribution system — Wikipedia | https://en.wikipedia.org/wiki/Global_distribution_system |
 | Overbooking — Wikipedia | https://en.wikipedia.org/wiki/Overbooking |
 | Design an Airline Central Reservation System — Chirag Hasija | https://chiraghasija.cc/posts/design-airline-central-reservation-system-design/ |
+
+## Progressive Insurance engineering track (2026-12-12 ingest)
+
+| Title | URL |
+| --- | --- |
+| Core Values — Progressive | https://www.progressive.com/about/core-values/ |
+| Progressive Insurance Culture | https://careers.progressive.com/pages/difference-our-culture/ |
+| Interviewing at Progressive | https://careers.progressive.com/pages/how-we-hire-application-next-steps-interviewing/ |
+| How to Prepare for a Technical Screening — Progressive | https://careers.progressive.com/posts/how-to-prepare-for-a-technical-screening/ |
+| Progressive Insurance Software Engineer Interview — Dataford | https://dataford.io/interview-guides/progressive-insurance/software-engineer |
+| Progressive Insurance Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Progressive-Insurance-Interview-Questions-E546.htm |
+
+## Allstate engineering track (2026-12-12 ingest)
+
+| Title | URL |
+| --- | --- |
+| Our Shared Purpose — Allstate | https://www.allstatecorporation.com/about/our-shared-purpose.aspx |
+| Hiring process — Allstate | https://www.allstatecorporation.com/careers/hiring-process.aspx |
+| Interview tips — Allstate | https://www.allstatecorporation.com/careers/interview-tips.aspx |
+| Software Engineer (All Levels) JD — Allstate | https://www.allstate.jobs/job/23927829/ |
+| Allstate Software Engineer Interview — Dataford | https://dataford.io/interview-guides/allstate/software-engineer |
+| Allstate Software Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Allstate-Software-Engineer-Interview-Questions-EI_IE2341.0,8_KO9,26.htm |
+
+## USAA engineering track (2026-12-12 ingest)
+
+| Title | URL |
+| --- | --- |
+| About USAA | https://www.usaajobs.com/about-usaa |
+| USAA Careers Frequently Asked Questions | https://www.usaajobs.com/FAQs |
+| USAA: Where Service Means So Much More | https://www.usaajobs.com/USAA-Where-Service-is-a-Core-Value-Not-a-Core-Requirement |
+| USAA Software Engineer Interview — Dataford | https://dataford.io/interview-guides/usaa/software-engineer |
+| USAA Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/USAA-Interview-Questions-E3033.htm |
+
+## Sort List outline (2026-12-12 ingest)
+
+| Title | URL |
+| --- | --- |
+| 148. Sort List — LeetCode | https://leetcode.com/problems/sort-list/ |
+| Sort List — NeetCode | https://neetcode.io/solutions/sort-list |
+| Merge sort — Wikipedia | https://en.wikipedia.org/wiki/Merge_sort |
+
+## Live streaming / Twitch system design outline (2026-12-12 ingest)
+
+| Title | URL |
+| --- | --- |
+| HTTP Live Streaming — Wikipedia | https://en.wikipedia.org/wiki/HTTP_Live_Streaming |
+| Real-Time Messaging Protocol — Wikipedia | https://en.wikipedia.org/wiki/Real-Time_Messaging_Protocol |
+| Ingesting Live Video Streams at Global Scale — Twitch | https://blog.twitch.tv/en/2022/04/26/ingesting-live-video-streams-at-global-scale/ |
+| Twitch State of Engineering 2023 | https://blog.twitch.tv/en/2023/09/28/twitch-state-of-engineering-2023/ |
+| Distribution @ Twitch — Media over QUIC | https://moq.dev/blog/distribution-at-twitch/ |

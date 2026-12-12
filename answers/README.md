@@ -193,6 +193,7 @@
 | Merge Sorted Array (in-place from the back) | [coding-merge-sorted-array.md](coding-merge-sorted-array.md) |
 | Remove duplicates from sorted array (write pointer) | [coding-remove-duplicates.md](coding-remove-duplicates.md) |
 | Intersection of two linked lists (switch-head pointers) | [coding-intersection-list.md](coding-intersection-list.md) |
+| Sort List (merge sort on a linked list) | [coding-sort-list.md](coding-sort-list.md) |
 
 ## System design
 
@@ -238,6 +239,7 @@
 | Food delivery / DoorDash (kitchen clock + dispatch) | [system-design-food-delivery.md](system-design-food-delivery.md) |
 | Music streaming / Spotify (signed URL + CDN) | [system-design-music-streaming.md](system-design-music-streaming.md) |
 | Flight booking / airline CRS (PNR + nested classes) | [system-design-flight-booking.md](system-design-flight-booking.md) |
+| Live streaming / Twitch (ingest + HLS live edge) | [system-design-live-streaming.md](system-design-live-streaming.md) |
 
 ## Behavioral (STAR outlines)
 

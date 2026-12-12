@@ -327,6 +327,9 @@
 | [united.md](companies/united.md) | United Airlines — Core4 Safety-first, HireVue, Digital Technology |
 | [southwest.md](companies/southwest.md) | Southwest — Heart / LUV Promise, official hire page, AWS-practical panel |
 | [american-airlines.md](companies/american-airlines.md) | American Airlines — purpose + ADEPT / IT, C#/Java, Fort Worth campus |
+| [progressive.md](companies/progressive.md) | Progressive — IGOE + Profit, Targeted Selection, SME tech stories |
+| [allstate.md](companies/allstate.md) | Allstate — Shared Purpose, official simulation + technical, no general US visa |
+| [usaa.md](companies/usaa.md) | USAA — four values, official assessments + background, military-member stack |
 
 ## Role-specific
 
@@ -534,6 +537,7 @@
 | [coding-merge-sorted-array.md](answers/coding-merge-sorted-array.md) | Merge Sorted Array (in-place from the back) |
 | [coding-remove-duplicates.md](answers/coding-remove-duplicates.md) | Remove duplicates from sorted array (write pointer) |
 | [coding-intersection-list.md](answers/coding-intersection-list.md) | Intersection of two linked lists (switch-head pointers) |
+| [coding-sort-list.md](answers/coding-sort-list.md) | Sort List (merge sort on a linked list) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -574,6 +578,7 @@
 | [system-design-food-delivery.md](answers/system-design-food-delivery.md) | Food delivery / DoorDash (kitchen clock + three-sided dispatch) |
 | [system-design-music-streaming.md](answers/system-design-music-streaming.md) | Music streaming / Spotify (signed URL + CDN chunks) |
 | [system-design-flight-booking.md](answers/system-design-flight-booking.md) | Flight booking / airline CRS (PNR + nested class inventory) |
+| [system-design-live-streaming.md](answers/system-design-live-streaming.md) | Live streaming / Twitch (ingest PoP + HLS playlist edge) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |
