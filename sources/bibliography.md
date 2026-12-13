@@ -5199,3 +5199,52 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Ingesting Live Video Streams at Global Scale — Twitch | https://blog.twitch.tv/en/2022/04/26/ingesting-live-video-streams-at-global-scale/ |
 | Twitch State of Engineering 2023 | https://blog.twitch.tv/en/2023/09/28/twitch-state-of-engineering-2023/ |
 | Distribution @ Twitch — Media over QUIC | https://moq.dev/blog/distribution-at-twitch/ |
+
+## State Farm engineering track (2026-12-13 ingest)
+
+| Title | URL |
+| --- | --- |
+| Code of Conduct — State Farm | https://www.statefarm.com/about-us/company-overview/code-of-conduct |
+| The Process — State Farm Careers | https://jobs.statefarm.com/employment-process |
+| State Farm hiring process: steps, tests and AI rule — Prept | https://prept.fyi/interviews/state-farm |
+| State Farm Software Engineer Interview — Dataford | https://dataford.io/interview-guides/state-farm/software-engineer |
+| State Farm Software Developer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/State-Farm-Software-Developer-Interview-Questions-EI_IE2990.0,10_KO11,29.htm |
+
+## GEICO engineering track (2026-12-13 ingest)
+
+| Title | URL |
+| --- | --- |
+| GEICO Careers | https://careers.geico.com/us/en/ |
+| GEICO Careers — Great Company / Careers / Culture / Rewards | https://careers.geico.com/great-page |
+| GEICO Software Engineer Interview — Dataford | https://dataford.io/interview-guides/geico/software-engineer |
+| GEICO Interview Process & Questions (2026) — TrueInterview | https://trueinterview.io/study/geico-interview-process |
+| GEICO Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/GEICO-Software-Engineer-Interview-Questions-EI_IE270.0,5_KO6,23.htm |
+
+## Liberty Mutual engineering track (2026-12-13 ingest)
+
+| Title | URL |
+| --- | --- |
+| Identity and Values — Liberty Mutual Careers | https://jobs.libertymutualgroup.com/life-at-liberty/identity-and-values/ |
+| Hiring Process — Liberty Mutual | https://www.libertymutualgroup.com/about-lm/careers/hiring-process |
+| Coding Interview — Liberty Mutual Careers | https://jobs.libertymutualgroup.com/careers/early-talent/codinginterview/ |
+| Resources — Liberty Mutual Careers | https://jobs.libertymutualgroup.com/life-at-liberty/resources/ |
+| Liberty Mutual Insurance Software Engineer Interview — Dataford | https://dataford.io/interview-guides/liberty-mutual-insurance/software-engineer |
+| Liberty Mutual Insurance Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Liberty-Mutual-Insurance-Software-Engineer-Interview-Questions-EI_IE2874.0,24_KO25,42.htm |
+
+## Flatten Binary Tree to Linked List outline (2026-12-13 ingest)
+
+| Title | URL |
+| --- | --- |
+| 114. Flatten Binary Tree to Linked List — LeetCode | https://leetcode.com/problems/flatten-binary-tree-to-linked-list/ |
+| Flatten Binary Tree to Linked List — NeetCode | https://neetcode.io/solutions/flatten-binary-tree-to-linked-list |
+| Tree traversal — Wikipedia | https://en.wikipedia.org/wiki/Tree_traversal |
+
+## CDN system design outline (2026-12-13 ingest)
+
+| Title | URL |
+| --- | --- |
+| Content delivery network — Wikipedia | https://en.wikipedia.org/wiki/Content_delivery_network |
+| Anycast — Wikipedia | https://en.wikipedia.org/wiki/Anycast |
+| CDN Reference Architecture — Cloudflare | https://developers.cloudflare.com/reference-architecture/architectures/cdn/ |
+| Tiered Cache — Cloudflare Docs | https://developers.cloudflare.com/cache/how-to/tiered-cache/ |
+| Rethinking Cache Purge — Cloudflare Blog | https://blog.cloudflare.com/part1-coreless-purge/ |

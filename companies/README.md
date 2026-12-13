@@ -281,6 +281,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Progressive Insurance | [progressive.md](progressive.md) | IGOE + Profit; official Targeted Selection; SME tech stories |
 | Allstate | [allstate.md](allstate.md) | Shared Purpose; official simulation + technical; no general US visa |
 | USAA | [usaa.md](usaa.md) | Four values; official assessments + background; military-member stack |
+| State Farm | [state-farm.md](state-farm.md) | Mutual P&C; official no-AI hire; HireVue + panel |
+| GEICO | [geico.md](geico.md) | Berkshire Pledge; Flex; Codility / design hour |
+| Liberty Mutual | [liberty-mutual.md](liberty-mutual.md) | Five values; official Codility think-aloud |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 
