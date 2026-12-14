@@ -333,6 +333,9 @@
 | [state-farm.md](companies/state-farm.md) | State Farm — mutual P&C, official no-AI hire, HireVue + panel |
 | [geico.md](companies/geico.md) | GEICO — Berkshire Pledge, Flex, Codility / design hour |
 | [liberty-mutual.md](companies/liberty-mutual.md) | Liberty Mutual — five values, official Codility think-aloud |
+| [travelers.md](companies/travelers.md) | Travelers — Promise, EDP, conversational panel / resume architecture |
+| [nationwide.md](companies/nationwide.md) | Nationwide — four values, “on your side,” Guidewire / STAR-heavy |
+| [hartford.md](companies/hartford.md) | The Hartford — six values, official camera-on hire, API / AWS |
 
 ## Role-specific
 
@@ -542,6 +545,7 @@
 | [coding-intersection-list.md](answers/coding-intersection-list.md) | Intersection of two linked lists (switch-head pointers) |
 | [coding-sort-list.md](answers/coding-sort-list.md) | Sort List (merge sort on a linked list) |
 | [coding-flatten-tree.md](answers/coding-flatten-tree.md) | Flatten binary tree to linked list (pre-order relink) |
+| [coding-reverse-words.md](answers/coding-reverse-words.md) | Reverse words in a string (tokenize + collapse spaces) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -584,6 +588,7 @@
 | [system-design-flight-booking.md](answers/system-design-flight-booking.md) | Flight booking / airline CRS (PNR + nested class inventory) |
 | [system-design-live-streaming.md](answers/system-design-live-streaming.md) | Live streaming / Twitch (ingest PoP + HLS playlist edge) |
 | [system-design-cdn.md](answers/system-design-cdn.md) | CDN / edge cache (anycast + shield + purge) |
+| [system-design-load-balancer.md](answers/system-design-load-balancer.md) | Load balancer (ECMP L4 + Maglev hash + L7) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |

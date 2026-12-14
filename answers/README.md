@@ -195,6 +195,7 @@
 | Intersection of two linked lists (switch-head pointers) | [coding-intersection-list.md](coding-intersection-list.md) |
 | Sort List (merge sort on a linked list) | [coding-sort-list.md](coding-sort-list.md) |
 | Flatten binary tree to linked list (pre-order relink) | [coding-flatten-tree.md](coding-flatten-tree.md) |
+| Reverse words in a string (tokenize + collapse spaces) | [coding-reverse-words.md](coding-reverse-words.md) |
 
 ## System design
 
@@ -242,6 +243,7 @@
 | Flight booking / airline CRS (PNR + nested classes) | [system-design-flight-booking.md](system-design-flight-booking.md) |
 | Live streaming / Twitch (ingest + HLS live edge) | [system-design-live-streaming.md](system-design-live-streaming.md) |
 | CDN / edge cache (anycast + shield + purge) | [system-design-cdn.md](system-design-cdn.md) |
+| Load balancer (ECMP L4 + Maglev hash + L7) | [system-design-load-balancer.md](system-design-load-balancer.md) |
 
 ## Behavioral (STAR outlines)
 

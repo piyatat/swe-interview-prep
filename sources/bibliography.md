@@ -5248,3 +5248,51 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | CDN Reference Architecture — Cloudflare | https://developers.cloudflare.com/reference-architecture/architectures/cdn/ |
 | Tiered Cache — Cloudflare Docs | https://developers.cloudflare.com/cache/how-to/tiered-cache/ |
 | Rethinking Cache Purge — Cloudflare Blog | https://blog.cloudflare.com/part1-coreless-purge/ |
+
+## Travelers engineering track (2026-12-14 ingest)
+
+| Title | URL |
+| --- | --- |
+| Travelers Careers | https://careers.travelers.com/ |
+| Technology & Analytics — Travelers Careers | https://careers.travelers.com/experienced-professionals/technology_analytics/ |
+| Engineering Development Program (EDP) — Software Engineering — Travelers Workday | https://travelers.wd5.myworkdayjobs.com/en-US/External/job/Engineering-Development-Program--EDP----Software-Engineering_R-52271 |
+| Travelers Software Engineer Interview — Dataford | https://dataford.io/interview-guides/travelers/software-engineer |
+| Travelers Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Travelers-Software-Engineer-Interview-Questions-EI_IE1904.0,9_KO10,27.htm |
+
+## Nationwide engineering track (2026-12-14 ingest)
+
+| Title | URL |
+| --- | --- |
+| Our Vision and Values — Nationwide | https://www.nationwide.com/personal/about-us/careers/values/ |
+| Careers at Nationwide | https://careers.nationwide.com/ |
+| Engineer, Software Engineer — Nationwide Careers | https://careers.nationwide.com/engineer-software-engineer/job/AD34EB8A9D1BCEB47E0014A645B3B2D2 |
+| Nationwide Software Engineer Interview — Dataford | https://dataford.io/interview-guides/nationwide/software-engineer |
+| Nationwide Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Nationwide-Software-Engineer-Interview-Questions-EI_IE2913.0,10_KO11,28.htm |
+
+## The Hartford engineering track (2026-12-14 ingest)
+
+| Title | URL |
+| --- | --- |
+| Our Culture — The Hartford | https://www.thehartford.com/about-us/corporate-culture |
+| Hiring Process — The Hartford | https://www.thehartford.com/careers/hiring-process |
+| Careers — The Hartford | https://www.thehartford.com/careers |
+| The Hartford Software Engineer Interview — Dataford | https://dataford.io/interview-guides/the-hartford/software-engineer |
+| The Hartford Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/The-Hartford-Software-Engineer-Interview-Questions-EI_IE4314.0,12_KO13,30.htm |
+
+## Reverse Words in a String outline (2026-12-14 ingest)
+
+| Title | URL |
+| --- | --- |
+| 151. Reverse Words in a String — LeetCode | https://leetcode.com/problems/reverse-words-in-a-string/ |
+| In-place algorithm — Wikipedia | https://en.wikipedia.org/wiki/In-place_algorithm |
+| LeetCode Top Interview 150 | https://leetcode.com/studyplan/top-interview-150/ |
+
+## Load balancer system design outline (2026-12-14 ingest)
+
+| Title | URL |
+| --- | --- |
+| Load balancing (computing) — Wikipedia | https://en.wikipedia.org/wiki/Load_balancing_(computing) |
+| Equal-cost multi-path routing — Wikipedia | https://en.wikipedia.org/wiki/Equal-cost_multi-path_routing |
+| Maglev: A Fast and Reliable Software Network Load Balancer — Google Research | https://research.google/pubs/maglev-a-fast-and-reliable-software-network-load-balancer/ |
+| Managing Load — Google SRE Workbook | https://sre.google/workbook/managing-load/ |
+| See the software network load balancer design — Google Cloud Blog | https://cloud.google.com/blog/products/gcp/google-shares-software-network-load-balancer-design-powering-gcp-networking/ |

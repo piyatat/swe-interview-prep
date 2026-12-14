@@ -284,6 +284,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | State Farm | [state-farm.md](state-farm.md) | Mutual P&C; official no-AI hire; HireVue + panel |
 | GEICO | [geico.md](geico.md) | Berkshire Pledge; Flex; Codility / design hour |
 | Liberty Mutual | [liberty-mutual.md](liberty-mutual.md) | Five values; official Codility think-aloud |
+| Travelers | [travelers.md](travelers.md) | Promise + EDP; conversational panel / resume architecture |
+| Nationwide | [nationwide.md](nationwide.md) | Four values; “on your side”; Guidewire / STAR-heavy |
+| The Hartford | [hartford.md](hartford.md) | Six values; official camera-on hire; API / AWS |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 
