@@ -196,6 +196,7 @@
 | Sort List (merge sort on a linked list) | [coding-sort-list.md](coding-sort-list.md) |
 | Flatten binary tree to linked list (pre-order relink) | [coding-flatten-tree.md](coding-flatten-tree.md) |
 | Reverse words in a string (tokenize + collapse spaces) | [coding-reverse-words.md](coding-reverse-words.md) |
+| Random pick with weight (prefix + lower bound) | [coding-random-pick-weight.md](coding-random-pick-weight.md) |
 
 ## System design
 
@@ -244,6 +245,7 @@
 | Live streaming / Twitch (ingest + HLS live edge) | [system-design-live-streaming.md](system-design-live-streaming.md) |
 | CDN / edge cache (anycast + shield + purge) | [system-design-cdn.md](system-design-cdn.md) |
 | Load balancer (ECMP L4 + Maglev hash + L7) | [system-design-load-balancer.md](system-design-load-balancer.md) |
+| Auth / SSO (OIDC code + PKCE, session vs JWT) | [system-design-auth.md](system-design-auth.md) |
 
 ## Behavioral (STAR outlines)
 

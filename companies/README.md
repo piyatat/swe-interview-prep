@@ -287,6 +287,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Travelers | [travelers.md](travelers.md) | Promise + EDP; conversational panel / resume architecture |
 | Nationwide | [nationwide.md](nationwide.md) | Four values; “on your side”; Guidewire / STAR-heavy |
 | The Hartford | [hartford.md](hartford.md) | Six values; official camera-on hire; API / AWS |
+| Humana | [humana.md](humana.md) | Three values; official site-only apply; Medicare / CenterWell |
+| The Cigna Group | [cigna.md](cigna.md) | One values line; Evernorth vs Healthcare; official AI recruiter |
+| MetLife | [metlife.md](metlife.md) | Four values + New Frontier; Java / Azure; Cary GT |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

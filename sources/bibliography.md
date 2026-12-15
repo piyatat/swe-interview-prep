@@ -5296,3 +5296,55 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Maglev: A Fast and Reliable Software Network Load Balancer — Google Research | https://research.google/pubs/maglev-a-fast-and-reliable-software-network-load-balancer/ |
 | Managing Load — Google SRE Workbook | https://sre.google/workbook/managing-load/ |
 | See the software network load balancer design — Google Cloud Blog | https://cloud.google.com/blog/products/gcp/google-shares-software-network-load-balancer-design-powering-gcp-networking/ |
+
+## Humana engineering track (2026-12-15 ingest)
+
+| Title | URL |
+| --- | --- |
+| About Humana values and culture | https://careers.humana.com/us/en/about-us |
+| How we hire — Humana | https://careers.humana.com/us/en/how-we-hire |
+| Software Engineer — Humana Workday (R-434202) | https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Software-Engineer_R-434202-1 |
+| Humana Software Engineer Interview — Dataford | https://dataford.io/interview-guides/humana/software-engineer |
+| Humana Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Humana-Interview-Questions-E340.htm |
+
+## The Cigna Group engineering track (2026-12-15 ingest)
+
+| Title | URL |
+| --- | --- |
+| About Us — The Cigna Group | https://www.thecignagroup.com/about-us |
+| How We Hire — The Cigna Group Careers | https://jobs.thecignagroup.com/us/en/how-we-hire |
+| Life at The Cigna Group | https://jobs.thecignagroup.com/us/en/life-careers |
+| The Cigna Group Software Engineer Interview — Dataford | https://dataford.io/interview-guides/the-cigna-group/software-engineer |
+| The Cigna Group Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/The-Cigna-Group-Software-Engineer-Interview-Questions-EI_IE119.0,15_KO16,33.htm |
+
+## MetLife engineering track (2026-12-15 ingest)
+
+| Title | URL |
+| --- | --- |
+| For Our Workforce — MetLife values | https://www.metlife.com/global/impact/sustainability/report/for-our-workforce/ |
+| Code of Conduct and Ethics 2026 — MetLife | https://www.metlife.com/content/dam/metlifecom/us/homepage/about-us/corporate-governance/codes-of-conduct/business-ethics/2026/MetLife_Code-of-Conduct-and-Ethics-2026_English.pdf |
+| MetLife Careers | https://www.metlifecareers.com/en_US/ml/Home |
+| Software Engineer — MetLife Careers (Cary, 16871) | https://www.metlifecareers.com/en_US/ml/JobDetail/Software-Engineer/16871 |
+| MetLife Software Engineer Interview — Dataford | https://dataford.io/interview-guides/metlife/software-engineer |
+| MetLife Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/MetLife-Software-Engineer-Interview-Questions-EI_IE2899.0,7_KO8,25.htm |
+
+## Random Pick with Weight outline (2026-12-15 ingest)
+
+| Title | URL |
+| --- | --- |
+| 528. Random Pick with Weight — LeetCode | https://leetcode.com/problems/random-pick-with-weight/ |
+| Prefix sum — Wikipedia | https://en.wikipedia.org/wiki/Prefix_sum |
+| Binary search algorithm — Wikipedia | https://en.wikipedia.org/wiki/Binary_search_algorithm |
+| Alias method — Wikipedia | https://en.wikipedia.org/wiki/Alias_method |
+
+## Auth / SSO system design outline (2026-12-15 ingest)
+
+| Title | URL |
+| --- | --- |
+| RFC 6749 — OAuth 2.0 | https://www.rfc-editor.org/rfc/rfc6749 |
+| RFC 7636 — PKCE | https://www.rfc-editor.org/rfc/rfc7636 |
+| RFC 9700 — OAuth 2.0 Security BCP | https://www.rfc-editor.org/rfc/rfc9700 |
+| OpenID Connect Core 1.0 | https://openid.net/specs/openid-connect-core-1_0.html |
+| Session Management — OWASP Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html |
+| OAuth2 — OWASP Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html |
+
