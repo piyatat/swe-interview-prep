@@ -339,6 +339,9 @@
 | [humana.md](companies/humana.md) | Humana — three values, official site-only apply, Medicare / CenterWell |
 | [cigna.md](companies/cigna.md) | Cigna Group — one values line, Evernorth vs Healthcare, official AI recruiter |
 | [metlife.md](companies/metlife.md) | MetLife — four values + New Frontier, Java / Azure, Cary GT |
+| [elevance.md](companies/elevance.md) | Elevance Health — five values, Blues / Carelon, SQL + APIs |
+| [kaiser.md](companies/kaiser.md) | Kaiser Permanente — integrated care, five principles, KP Digital / KPIT |
+| [prudential.md](companies/prudential.md) | Prudential Financial — candor / accountability, official no-live-GenAI |
 
 ## Role-specific
 
@@ -550,6 +553,7 @@
 | [coding-flatten-tree.md](answers/coding-flatten-tree.md) | Flatten binary tree to linked list (pre-order relink) |
 | [coding-reverse-words.md](answers/coding-reverse-words.md) | Reverse words in a string (tokenize + collapse spaces) |
 | [coding-random-pick-weight.md](answers/coding-random-pick-weight.md) | Random pick with weight (prefix + lower bound) |
+| [coding-swap-pairs.md](answers/coding-swap-pairs.md) | Swap nodes in pairs (dummy + three-pointer) |
 | [system-design-url-shortener.md](answers/system-design-url-shortener.md) | URL shortener |
 | [system-design-news-feed.md](answers/system-design-news-feed.md) | News feed / home timeline |
 | [system-design-rate-limiter.md](answers/system-design-rate-limiter.md) | Rate limiter |
@@ -594,6 +598,7 @@
 | [system-design-cdn.md](answers/system-design-cdn.md) | CDN / edge cache (anycast + shield + purge) |
 | [system-design-load-balancer.md](answers/system-design-load-balancer.md) | Load balancer (ECMP L4 + Maglev hash + L7) |
 | [system-design-auth.md](answers/system-design-auth.md) | Auth / SSO (OIDC code+PKCE, session vs JWT) |
+| [system-design-dns.md](answers/system-design-dns.md) | DNS (recursive vs auth, TTL cache, anycast) |
 | [behavioral-conflict.md](answers/behavioral-conflict.md) | Disagreement STAR |
 | [behavioral-failure.md](answers/behavioral-failure.md) | Production incident STAR |
 | [behavioral-leadership.md](answers/behavioral-leadership.md) | Technical leadership STAR |

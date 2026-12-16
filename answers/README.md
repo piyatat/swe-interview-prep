@@ -197,6 +197,7 @@
 | Flatten binary tree to linked list (pre-order relink) | [coding-flatten-tree.md](coding-flatten-tree.md) |
 | Reverse words in a string (tokenize + collapse spaces) | [coding-reverse-words.md](coding-reverse-words.md) |
 | Random pick with weight (prefix + lower bound) | [coding-random-pick-weight.md](coding-random-pick-weight.md) |
+| Swap nodes in pairs (dummy + three-pointer) | [coding-swap-pairs.md](coding-swap-pairs.md) |
 
 ## System design
 
@@ -246,6 +247,7 @@
 | CDN / edge cache (anycast + shield + purge) | [system-design-cdn.md](system-design-cdn.md) |
 | Load balancer (ECMP L4 + Maglev hash + L7) | [system-design-load-balancer.md](system-design-load-balancer.md) |
 | Auth / SSO (OIDC code + PKCE, session vs JWT) | [system-design-auth.md](system-design-auth.md) |
+| DNS (recursive vs auth, TTL cache, anycast) | [system-design-dns.md](system-design-dns.md) |
 
 ## Behavioral (STAR outlines)
 

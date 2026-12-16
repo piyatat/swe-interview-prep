@@ -5348,3 +5348,56 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Session Management — OWASP Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html |
 | OAuth2 — OWASP Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html |
 
+## Elevance Health engineering track (2026-12-16 ingest)
+
+| Title | URL |
+| --- | --- |
+| A Mission-Driven Culture — Elevance Health | https://careers.elevancehealth.com/culture |
+| Careers — Elevance Health | https://careers.elevancehealth.com/ |
+| Elevance Health Interview Process — Dataford | https://dataford.io/interview-guides/elevance-health |
+| Elevance Health Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Elevance-Health-Software-Engineer-Interview-Questions-EI_IE47.0,15_KO16,33.htm |
+
+## Kaiser Permanente engineering track (2026-12-16 ingest)
+
+| Title | URL |
+| --- | --- |
+| Our Hiring Process — Kaiser Permanente | https://www.kaiserpermanentejobs.org/our-hiring-process |
+| Mission and History — Kaiser Permanente Jobs | https://www.kaiserpermanentejobs.org/mission-and-history |
+| Pre-Hire Assessments — Kaiser Permanente | https://www.kaiserpermanentejobs.org/pre-hire-assessments |
+| Principles of Responsibility — Kaiser Permanente | https://compliance.kaiserpermanente.org/wp-content/uploads/2022/11/Principles-of-Responsibility_11.21.2022.pdf |
+| IT Applications Engineer IV, Java — Kaiser Permanente Jobs | https://www.kaiserpermanentejobs.org/job/greensboro/it-applications-engineer-iv-java-api-karate-quarkus-ci-cd/641/96363141840 |
+| Kaiser Permanente Software Engineer Interview — Dataford | https://dataford.io/interview-guides/kaiser-permanente/software-engineer |
+| Kaiser Permanente Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Kaiser-Permanente-Software-Engineer-Interview-Questions-EI_IE194.0,17_KO18,35.htm |
+
+## Prudential Financial engineering track (2026-12-16 ingest)
+
+| Title | URL |
+| --- | --- |
+| Prudential 2025 Sustainability Report | https://prudential.scene7.com/is/content/prudential/2025-Sustainability-Report |
+| Guidance for Candidate Use of GenAI — PGIM / Prudential | https://jobs.pgim.com/us-en/job-categories/experienced-hire |
+| Lead, Software Engineer - Full Stack — Prudential Careers | https://pru.wd5.myworkdayjobs.com/en-US/Careers/job/Lead--Software-Engineer---Full-Stack_R-124782-1 |
+| Careers — Prudential Workday | https://pru.wd5.myworkdayjobs.com/Careers |
+| Prudential Software Engineer Interview — Dataford | https://dataford.io/interview-guides/prudential/software-engineer |
+| Prudential Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Prudential-Software-Engineer-Interview-Questions-EI_IE2944.0,10_KO11,28.htm |
+
+## Swap Nodes in Pairs outline (2026-12-16 ingest)
+
+| Title | URL |
+| --- | --- |
+| 24. Swap Nodes in Pairs — LeetCode | https://leetcode.com/problems/swap-nodes-in-pairs/ |
+| Linked list — Wikipedia | https://en.wikipedia.org/wiki/Linked_list |
+| Swap Nodes in Pairs — NeetCode | https://neetcode.io/solutions/swap-nodes-in-pairs |
+
+## DNS system design outline (2026-12-16 ingest)
+
+| Title | URL |
+| --- | --- |
+| RFC 1034 — Domain names: concepts and facilities | https://www.rfc-editor.org/rfc/rfc1034 |
+| RFC 1035 — Domain names: implementation and specification | https://www.rfc-editor.org/rfc/rfc1035 |
+| RFC 2308 — Negative Caching of DNS Queries | https://www.rfc-editor.org/rfc/rfc2308 |
+| Domain Name System — Wikipedia | https://en.wikipedia.org/wiki/Domain_Name_System |
+| Anycast — Wikipedia | https://en.wikipedia.org/wiki/Anycast |
+| What Is Recursive DNS? — Cloudflare | https://www.cloudflare.com/learning/dns/what-is-recursive-dns/ |
+| Upstream resolution — Cloudflare 1.1.1.1 docs | https://developers.cloudflare.com/1.1.1.1/upstream-resolution/ |
+| How Rust and Wasm power Cloudflare's 1.1.1.1 | https://blog.cloudflare.com/big-pineapple-intro/ |
+

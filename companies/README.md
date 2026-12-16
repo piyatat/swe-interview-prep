@@ -290,6 +290,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Humana | [humana.md](humana.md) | Three values; official site-only apply; Medicare / CenterWell |
 | The Cigna Group | [cigna.md](cigna.md) | One values line; Evernorth vs Healthcare; official AI recruiter |
 | MetLife | [metlife.md](metlife.md) | Four values + New Frontier; Java / Azure; Cary GT |
+| Elevance Health | [elevance.md](elevance.md) | Five values; Blues / Carelon; SQL + APIs |
+| Kaiser Permanente | [kaiser.md](kaiser.md) | Integrated care; five principles; KP Digital / KPIT |
+| Prudential Financial | [prudential.md](prudential.md) | Candor / accountability; official no-live-GenAI |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 
