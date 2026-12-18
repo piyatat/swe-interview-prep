@@ -293,6 +293,9 @@ Interview **shape** varies more by company type than by job title. Pick a track 
 | Elevance Health | [elevance.md](elevance.md) | Five values; Blues / Carelon; SQL + APIs |
 | Kaiser Permanente | [kaiser.md](kaiser.md) | Integrated care; five principles; KP Digital / KPIT |
 | Prudential Financial | [prudential.md](prudential.md) | Candor / accountability; official no-live-GenAI |
+| AbbVie | [abbvie.md](abbvie.md) | Ways We Work; BTS / GxP; reported panel + presentation |
+| Amgen | [amgen.md](amgen.md) | Eight values; TO / Tampa hybrid; reported OA or HM then panel |
+| Vanguard | [vanguard.md](vanguard.md) | Stewardship; official entry-level HackerRank; Super Day case |
 
 All tracks still use [../general/](../general/) fundamentals — tracks change **emphasis and story style**, not whether you need coding practice.
 

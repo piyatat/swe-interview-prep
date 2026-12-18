@@ -5401,3 +5401,51 @@ Sources used to seed this corpus (2026-08-22). Access dates reflect research run
 | Upstream resolution — Cloudflare 1.1.1.1 docs | https://developers.cloudflare.com/1.1.1.1/upstream-resolution/ |
 | How Rust and Wasm power Cloudflare's 1.1.1.1 | https://blog.cloudflare.com/big-pineapple-intro/ |
 
+## AbbVie engineering track (2026-12-18 ingest)
+
+| Title | URL |
+| --- | --- |
+| Life at AbbVie | https://www.abbvie.com/join-us/life-at-abbvie.html |
+| Full-Stack Software Engineer II — AbbVie Careers | https://careers.abbvie.com/en/job/full-stack-software-engineer-ii-in-mettawa-il-jid-36859 |
+| Careers — AbbVie | https://careers.abbvie.com/ |
+| AbbVie Software Engineer Interview — Dataford | https://dataford.io/interview-guides/abbvie/software-engineer |
+| AbbVie Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/AbbVie-Interview-Questions-E649837.htm |
+
+## Amgen engineering track (2026-12-18 ingest)
+
+| Title | URL |
+| --- | --- |
+| Mission and Values — Amgen | https://www.amgen.com/about/mission-and-values |
+| Frequently Asked Questions — Amgen Careers | https://careers.amgen.com/en/FAQs |
+| Software Engineer R-251398 — Amgen Workday | https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Software-Engineer_R-251398 |
+| Amgen Software Engineer Interview — Dataford | https://dataford.io/interview-guides/amgen/software-engineer |
+| Amgen Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Amgen-Interview-Questions-E1130.htm |
+| Amgen Senior Engineer Interview — Glassdoor | https://www.glassdoor.com/Interview/Amgen-Senior-Engineer-Interview-Questions-EI_IE1130.0,5_KO6,21.htm |
+
+## Vanguard engineering track (2026-12-18 ingest)
+
+| Title | URL |
+| --- | --- |
+| Ethics and integrity — Vanguard | https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ethics-and-integrity.html |
+| Technology opportunities — Vanguard careers | https://www.vanguardjobs.com/our-teams/technology/ |
+| How Neel P. centers service in his tech career — Vanguard Careers | https://www.vanguardjobs.com/career-blog/2026/01/21/neel-p-service-centered-tech-career/ |
+| Vanguard Software Engineer Interview — Dataford | https://dataford.io/interview-guides/vanguard/software-engineer |
+| Vanguard Software Engineer Interview Questions — Glassdoor | https://www.glassdoor.com/Interview/Vanguard-Software-Engineer-Interview-Questions-EI_IE4084.0,8_KO9,26.htm |
+
+## Simplify Path outline (2026-12-18 ingest)
+
+| Title | URL |
+| --- | --- |
+| 71. Simplify Path — LeetCode | https://leetcode.com/problems/simplify-path/ |
+| Path (computing) — Wikipedia | https://en.wikipedia.org/wiki/Path_(computing) |
+| Simplify Path — NeetCode | https://neetcode.io/solutions/simplify-path |
+
+## Order book / matching engine outline (2026-12-18 ingest)
+
+| Title | URL |
+| --- | --- |
+| Order book — Wikipedia | https://en.wikipedia.org/wiki/Order_book |
+| How CME Group Ag Markets Operate — FIFO / CLOB | https://www.cmegroup.com/education/articles-and-reports/overview-what-makes-ags-markets-work.html |
+| Supported Matching Algorithms — CME Globex (FIFO) | https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported+Matching+Algorithms |
+| The LMAX Architecture — Martin Fowler | https://martinfowler.com/articles/lmax.html |
+
